@@ -346,3 +346,5 @@ td.num,th.num{text-align:right}
 .tk-date{color:#9ca3af;font-size:12px;margin-left:auto}
 .tk-pnl{min-width:66px;text-align:right;font-weight:700;font-size:14px}
 .tk-l2{color:#6b7280;font-size:12px;margin-top:3px}
+
+.track th:last-child,.track td:last-child{padding-left:14px}
