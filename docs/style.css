@@ -348,3 +348,5 @@ td.num,th.num{text-align:right}
 .tk-l2{color:#6b7280;font-size:12px;margin-top:3px}
 
 .track th:last-child,.track td:last-child{padding-left:14px}
+
+.tk-new{background:#dc2626;color:#fff;font-size:10px;border-radius:3px;padding:0 4px;vertical-align:1px}
