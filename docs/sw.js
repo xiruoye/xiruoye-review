@@ -1,12 +1,12 @@
 // 仅保存本路径的公开首页和应用图标，始终优先联网。
-const root=self.registration.scope, cacheName='qiry-45-'+root;
+const root=self.registration.scope, cacheName='qiry-50-'+root;
 const index=root+'index.html';
 const files=['icon-192.png','icon-512.png','ridge.svg','manifest.webmanifest'].map(n=>root+n);
 async function load(url){
   const cache=await caches.open(cacheName);
   try {
     const res=await fetch(url,{cache:'no-cache'});
-    if (res.ok && (url!==index || await res.clone().text().then(t=>t.includes('id="app45"') && !t.includes('data-private="true"')))){
+    if (res.ok && (url!==index || await res.clone().text().then(t=>(t.includes('id="app50"')||t.includes('id="app45"')) && !t.includes('data-private="true"')))){
       await cache.put(url,res.clone());
     }
     return res;
