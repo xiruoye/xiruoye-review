@@ -1,5 +1,5 @@
 // 只接管公开工作台。每次启动校验首页，已有的笔记和旧缓存不做清理。
-const root=self.registration.scope, cacheName='qiry-61-'+root
+const root=self.registration.scope, cacheName='qiry-62-'+root
 const index=root+'index.html'
 const files=['icon-192.png','icon-512.png','ridge.svg','manifest.webmanifest'].map(n=>root+n)
 async function load(url){
@@ -8,7 +8,7 @@ async function load(url){
  try{
   const res=await fetch(url,{cache:'no-store'})
   if(res.ok && cache){
-    const valid=url!==index || await res.clone().text().then(t=>t.includes('id="app61"')&&!t.includes('data-private="true"'))
+    const valid=url!==index || await res.clone().text().then(t=>t.includes('id="app62"')&&!t.includes('data-private="true"'))
     if(valid)try{await cache.put(url,res.clone())}catch{}
   }
   if(res.ok || res.status<500)return res
